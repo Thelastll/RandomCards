@@ -1,0 +1,15 @@
+F:\napisanie_coda\ConsoleApp\bin\Debug\ConsoleApp.exe.config
+F:\napisanie_coda\ConsoleApp\bin\Debug\ConsoleApp.exe
+F:\napisanie_coda\ConsoleApp\bin\Debug\ConsoleApp.pdb
+F:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+F:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+F:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.exe
+F:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.pdb
+E:\napisanie_coda\ConsoleApp\bin\Debug\ConsoleApp.exe.config
+E:\napisanie_coda\ConsoleApp\bin\Debug\ConsoleApp.exe
+E:\napisanie_coda\ConsoleApp\bin\Debug\ConsoleApp.pdb
+E:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+E:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.exe.config
+E:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+E:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.exe
+E:\napisanie_coda\ConsoleApp\obj\Debug\ConsoleApp.pdb
